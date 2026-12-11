@@ -1,10 +1,8 @@
 vim.pack.add({
-	{
-		src = "https://github.com/rose-pine/neovim",
-		name = "rose-pine",
-	},
+    {
+        src = "https://github.com/shaunsingh/nord.nvim",
+    },
 })
 
 vim.opt.termguicolors = true
-require("rose-pine").setup()
-vim.cmd.colorscheme("rose-pine")
+vim.cmd.colorscheme("nord")
