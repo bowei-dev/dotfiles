@@ -91,8 +91,8 @@
     enable = true;
     python = {
       prune = true;
-      versions = [ "3.14t" ];
-      default = [ "3.14t" ];
+      versions = [ "3.15t" ];
+      default = [ "3.15t" ];
     };
     tool = {
       prune = true;
